@@ -16,7 +16,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Version](https://img.shields.io/badge/version-2.0.1-green.svg)](https://github.com/TENETx0/Redlens)
 
-**Created by Monish Kanna**
+**Created by Monish Kanna S P**
 
 [Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Modules](#-modules) • [Customization](#-customization) • [Contributing](#-contributing)
 
@@ -43,30 +43,30 @@
 
 ### Core Capabilities
 
-- ✅ **Pre-flight Validation** - URL normalization, DNS resolution, redirect chain analysis
-- ✅ **Passive Reconnaissance** - WHOIS, DNS enumeration, subdomain discovery
-- ✅ **TLS/SSL Analysis** - Certificate validation, cipher suite analysis, vulnerability detection
-- ✅ **HTTP Security Headers** - Comprehensive header analysis with security scoring
-- ✅ **Technology Fingerprinting** - Web server, framework, CMS detection
-- ✅ **Application Surface Mapping** - Intelligent web crawling and sitemap generation
-- ✅ **Directory & File Discovery** - Customizable wordlist-based enumeration (200+ paths)
-- ✅ **Authentication & Session Analysis** - Login detection, session management testing
-- ✅ **Input Validation Testing** - XSS, SQLi, command injection detection
-- ✅ **API Reconnaissance** - REST/GraphQL endpoint discovery, JWT analysis, 200+ patterns
-- ✅ **Cloud Exposure Analysis** - AWS/Azure/GCP detection, bucket scanning, 13+ providers
+-  **Pre-flight Validation** - URL normalization, DNS resolution, redirect chain analysis
+-  **Passive Reconnaissance** - WHOIS, DNS enumeration, subdomain discovery
+-  **TLS/SSL Analysis** - Certificate validation, cipher suite analysis, vulnerability detection
+-  **HTTP Security Headers** - Comprehensive header analysis with security scoring
+-  **Technology Fingerprinting** - Web server, framework, CMS detection
+-  **Application Surface Mapping** - Intelligent web crawling and sitemap generation
+-  **Directory & File Discovery** - Customizable wordlist-based enumeration (200+ paths)
+-  **Authentication & Session Analysis** - Login detection, session management testing
+-  **Input Validation Testing** - XSS, SQLi, command injection detection
+-  **API Reconnaissance** - REST/GraphQL endpoint discovery, JWT analysis, 200+ patterns
+-  **Cloud Exposure Analysis** - AWS/Azure/GCP detection, bucket scanning, 13+ providers
 
 ### Advanced Features
 
-- 🎨 **Beautiful UI** - Gradient ASCII art, animated stars, progress bars
-- 🔄 **Multi-Scan Support** - Run multiple modules sequentially
-- 📈 **Progress Tracking** - Real-time scan progress and statistics
-- 🎯 **Target Switching** - Change targets without restarting
-- 📝 **Comprehensive Reports** - Detailed findings with severity classification
-- 🛠️ **Helper Scripts** - 10+ additional tools for deep analysis
+-  **Beautiful UI** - Gradient ASCII art, animated stars, progress bars
+-  **Multi-Scan Support** - Run multiple modules sequentially
+-  **Progress Tracking** - Real-time scan progress and statistics
+-  **Target Switching** - Change targets without restarting
+-  **Comprehensive Reports** - Detailed findings with severity classification
+-  **Helper Scripts** - 10+ additional tools for deep analysis
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### Prerequisites
 
