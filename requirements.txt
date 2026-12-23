@@ -23,3 +23,5 @@ pyyaml>=6.0
 # HTTP/HTTPS Testing
 certifi>=2023.0.0
 
+#Please check all the requirements are satsified before running this application
+
